@@ -7,7 +7,7 @@
 #include "Lin_cfg.h"
 #include"Lin_lld_sci.h"
 
-
+/*Second submit for testing git*/
 
 /*BootConfigFlag type definition*/              
 eBootConfigFlag   BootConfigFlag; 
