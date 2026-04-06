@@ -1,0 +1,11 @@
+################################################################################
+# These macros are used by makefiles and argument files.
+# When a space is included in the path and quotes (") cannot be used,
+# a _ESCAPE version of the macro is added that escapes the space with backslash (\).
+################################################################################
+
+export GNU_Make_Install_DirEnv=$(CWInstallLocationEnv)/gnu/bin
+export ProjDirPath=C:/YJC/STEC/NXP/S12 Magniv lin and bootloader/pwm_FBL/yjc_boot_release20210421/yjc_boot_release/boot_prj/pwm_boot_358_0x60
+export CWInstallLocationEnv=C:/Freescale/CW MCU v11.1
+export MCUToolsBaseDirEnv=$(CWInstallLocationEnv)/MCU
+export S12Z_ToolsDirEnv=$(CWInstallLocationEnv)/MCU/S12lisa_Tools/Build_Tools

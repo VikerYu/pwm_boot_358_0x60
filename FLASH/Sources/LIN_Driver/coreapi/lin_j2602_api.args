@@ -1,0 +1,45 @@
+-nostdinc
+-nosyspath
+-i
+"$(ProjDirPath)/Project_Headers"
+-i
+"$(ProjDirPath)/Sources"
+-i
+"$(ProjDirPath)/Sources/bootloader"
+-i
+"$(ProjDirPath)/Sources/lin_cfg"
+-i
+"$(ProjDirPath)/Sources/LIN_Driver"
+-i
+"$(ProjDirPath)/Sources/LIN_Driver/bsp/SCI"
+-i
+"$(ProjDirPath)/Sources/LIN_Driver/coreapi"
+-i
+"$(ProjDirPath)/Sources/LIN_Driver/diagnostic"
+-i
+"$(ProjDirPath)/Sources/LIN_Driver/include"
+-i
+"$(ProjDirPath)/Sources/LIN_Driver/lowlevel"
+-i
+"$(ProjDirPath)/Sources/LIN_Driver/transport"
+-I-
+-I"$(MCUToolsBaseDirEnv)/S12lisa_Support/s12lisac/include"
+-I-
+-I"$(MCUToolsBaseDirEnv)/S12lisa_Support/s12lisac/src"
+-I-
+-I"$(MCUToolsBaseDirEnv)/S12lisa_Support/s12lisac/lib_small"
+-w possible
+-w extended
+-w extracomma
+-w emptydecl
+-w structclass
+-w notinlined
+-model small
+-bfield_lsbit_first
+-bfield_reduce_type
+-opt level=0
+-opt space
+-Cpp_Exceptions off
+-char unsigned
+-msgstyle parseable
+-sym full

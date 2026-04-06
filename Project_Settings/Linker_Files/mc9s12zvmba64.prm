@@ -1,0 +1,67 @@
+//HEXFILE Criticalparameter.sx
+/* This is a linker parameter file for the MC9S12ZVML128 */
+NAMES END /* CodeWarrior will pass all the needed files to the linker by command line. But here you may add your own files too. */
+
+SEGMENTS  /* Here all RAM/ROM areas of the device are listed. Used in PLACEMENT below. */
+
+/* Register space  */
+/*    IO_SEG        = PAGED         0x000000 TO   0x000FFF; intentionally not defined */
+
+/* RAM */
+     // SHADOW_RAM_S  = READ_WRITE  0x001000 TO 0x0010E1;			// 512 for functions that will be copied to RAM
+    //  RAM           = READ_WRITE  0x0010E2 TO 0x002FFF;
+    
+      SHADOW_RAM_S  = READ_WRITE  0x001000 TO 0x00115f;			// 512 for functions that will be copied to RAM
+      RAM           = READ_WRITE  0x001160 TO 0x002FFF;      
+
+/* EEPROM */
+      EEPROM        = READ_ONLY   0x100000 TO 0x1001FF;
+
+/* non-paged FLASHs */
+    //  ROM           = READ_ONLY   0xFF0000 TO 0xFFDDFF;
+    //  SHADOW_ROM_S  = READ_ONLY   0xFFDE00 TO 0xFFDFFF;			// 512 for funtions that will be copied to RAM
+    //  ROM_BOOT      = READ_ONLY   0xFFE000 TO 0xFFFDFF; // 0xFFFDFF    
+      
+      ROM           = READ_ONLY   0xFF0000 TO 0xFFDBFF;//0xFFE000
+       SHADOW_ROM_S  = READ_ONLY   0xFFE000 TO 0xFFE15f; // 512 for funtions that will be copied to RAM
+      ROM_BOOT      = READ_ONLY    0xFFE160 TO 0xFFFDFF; // 0xFFFDFF  
+      
+     //  SHADOW_ROM_S  = READ_ONLY   0xFFE000 TO 0xFFE0E1; // 512 for funtions that will be copied to RAM
+     // ROM_BOOT      = READ_ONLY   0xFFE0E2 TO 0xFFFDFF; // 0xFFFDFF       
+              
+    /*VECTORS       = READ_ONLY     0xFFFE00 TO   0xFFFFFF; intentionally not defined: used for VECTOR commands below */
+   //OSVECTORS      = READ_ONLY     0xFFFE10 TO   0xFFFFFF   /* OSEK interrupt vectors (use your vector.o) */
+END
+
+PLACEMENT /* here all predefined and user segments are placed into the SEGMENTS defined above. */
+      _PRESTART,              /* Used in HIWARE format: jump to _Startup at the code start */
+      STARTUP,                /* startup data structures */
+      ROM_VAR,                /* constant variables */
+      STRINGS,                /* string literals */
+      VIRTUAL_TABLE_SEGMENT,  /* C++ virtual table segment */
+    //.ostext,                /* OSEK */
+      NON_BANKED,             /* runtime routines which must not be banked */
+      DEFAULT_ROM,
+      COPY              INTO  ROM_BOOT;
+      SHADOW_ROM		INTO  SHADOW_ROM_S;   
+
+    //.stackstart,            /* eventually used for OSEK kernel awareness: Main-Stack Start */
+      SSTACK,                 /* allocate stack first to avoid overwriting variables on overflow */
+    //.stackend,              /* eventually used for OSEK kernel awareness: Main-Stack End */
+    DEFAULT_RAM         INTO  RAM;
+    SHADOW_RAM			INTO  SHADOW_RAM_S;	/* Reserve Shadow ROM to copy flash related functions here */	
+
+  //.vectors            INTO  OSVECTORS; /* OSEK */
+END
+
+ENTRIES /* keep the following unreferenced variables */
+    /* OSEK: always allocate the vector table and all dependent objects */
+  //_vectab OsBuildNumber _OsOrtiStackStart _OsOrtiStart
+END
+
+STACKSIZE 0x200
+
+VECTOR 0 _Startup /* reset vector: this is the default entry point for a C/C++ application. */
+//VECTOR 0 Entry  /* reset vector: this is the default entry point for an Assembly application. */
+//INIT Entry      /* for assembly applications: that this is as well the initialization entry point */
+

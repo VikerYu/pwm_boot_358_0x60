@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="com.freescale.cdt.launch.cw.download">
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IDconstant" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IDexecutable" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IDinitialized" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IDuninitialized" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IVconstant" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IVexecutable" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IVinitialized" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.IVuninitialized" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SDconstant" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SDexecutable" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SDinitialized" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SDuninitialized" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SVconstant" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SVexecutable" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SVinitialized" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Download.SVuninitialized" value="false"/>
+<intAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.coreIndex" value="0"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.homogeneousMulticore" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.initPath" value=""/>
+<stringAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.memConfigPath" value=""/>
+<stringAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.simulator" value=""/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.smp" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.systemType" value="com.freescale.cw.system.s12z.S12ZVMB.MC9S12ZVMBA64"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.useInitFile" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.Embedded Initialization.useMemoryConfigFile" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.S12Z Debugger.processor" value="MC9S12ZVMBA64"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.S12Z Interrupt.interrupt_disabled" value="true"/>
+<listAttribute key="com.freescale.cdt.debug.cw.CoreNameList">
+<listEntry value="MC9S12ZVMBA64#0"/>
+</listAttribute>
+<booleanAttribute key="com.freescale.cdt.debug.cw.DebuggerTab.StopAtProgramEntryPoint" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.DebuggerTab.StopAtStartUp" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.DebuggerTab.StopAtUserSpecified" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.Embedded Download.ExecuteTasks" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.Embedded Download.StandardDownload" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.PN_StopAtExit" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.PN_StopAtProgramEntryPoint" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.PN_StopAtStartUp" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.PN_StopAtUserSpecified" value="true"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.RefreshPolicy.RefreshPeriod" value="2.0"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.Symbolics.CacheSymbolicsBetweenRuns" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.Symbolics.UseExecutableCopy" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.UDPPort" value="1234"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.core.settings.ConnectionCommonData.TargetConnectionLost.RetryConnectionOn" value="true"/>
+<intAttribute key="com.freescale.cdt.debug.cw.core.settings.ConnectionCommonData.TargetConnectionLost.RetryTimeout" value="0"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.core.settings.ConnectionCommonData.TargetConnectionLost.RetryWithTimeoutOn" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.core.settings.ConnectionCommonData.TargetConnectionLost.TerminateConnectionOn" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.core.settings.ConnectionCommonData.TargetConnectionLost.promptUserActionOn" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.core.settings.DebuggerCommonData.Connection Protocol Plugin Name" value="S12Z GDI"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.core.settings.DebuggerCommonData.Connection Type" value="com.pemicro.mcu.debug.connections.pne.s12z"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.core.settings.DebuggerCommonData.Processor Attr Name" value="com.freescale.cdt.debug.cw.CW_SHADOWED_PREF.S12Z Debugger.processor"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.core.settings.GdiConnection.Common.PhysicalConnectionAttributeBase" value="com.pemicro.mcu.debug.connections.pne.s12z."/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.core.settings.GdiConnection.Common.logData" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.core.settings.rseSystemId" value="com.freescale.cdt.debug.cw.core.ui.rse.systemtype.bareboard.hardware.200902145213+0800"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.core.settings.wizardSystemNameHint" value="PnE Cyclone PRO"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.debuggerAddress" value="127.0.0.1"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.disableIO" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.ethCtrl" value="UEC1"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.executePerCoresReset" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.executePerprocessorReset" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.executeReset" value="false"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.gateway" value="127.0.0.1"/>
+<listAttribute key="com.freescale.cdt.debug.cw.initPathList">
+<listEntry value=""/>
+</listAttribute>
+<stringAttribute key="com.freescale.cdt.debug.cw.macAddress" value="**-**-**-**-**-**"/>
+<listAttribute key="com.freescale.cdt.debug.cw.memConfigPathList">
+<listEntry value=""/>
+</listAttribute>
+<stringAttribute key="com.freescale.cdt.debug.cw.netMask" value="255.255.255.255"/>
+<listAttribute key="com.freescale.cdt.debug.cw.perCoreResetList"/>
+<listAttribute key="com.freescale.cdt.debug.cw.perProcessorResetList"/>
+<stringAttribute key="com.freescale.cdt.debug.cw.processor" value="Generic"/>
+<listAttribute key="com.freescale.cdt.debug.cw.runOutOfResetList">
+<listEntry value="false"/>
+</listAttribute>
+<stringAttribute key="com.freescale.cdt.debug.cw.targetAddress" value="127.0.0.1"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.useGateway" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.useHSSTIO" value="false"/>
+<listAttribute key="com.freescale.cdt.debug.cw.useInitPathList">
+<listEntry value="false"/>
+</listAttribute>
+<booleanAttribute key="com.freescale.cdt.debug.cw.useMacAddress" value="false"/>
+<listAttribute key="com.freescale.cdt.debug.cw.useMemConfigPathList">
+<listEntry value="false"/>
+</listAttribute>
+<booleanAttribute key="com.freescale.cdt.debug.cw.useNetworkTransferIO" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.useSerialTransferIO" value="false"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.useStopTransferIO" value="true"/>
+<booleanAttribute key="com.freescale.cdt.debug.cw.useUDPPort" value="false"/>
+<stringAttribute key="com.pemicro.mcu.debug.connections.pne.s12z.Library" value="s12z_pne_gdi"/>
+<stringAttribute key="com.pemicro.mcu.debug.connections.pne.s12z.STARTUP_PORT" value="101"/>
+<stringAttribute key="com.pemicro.mcu.debug.connections.pne.s12z.STARTUP_interface_selection" value="3"/>
+<booleanAttribute key="forceShellDownload" value="false"/>
+<stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_ID" value="com.freescale.cdt.debug.cw.s12z.S12ZDebugger"/>
+<stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_REGISTER_GROUPS" value=""/>
+<stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_START_MODE" value="run"/>
+<booleanAttribute key="org.eclipse.cdt.launch.DEBUGGER_STOP_AT_MAIN" value="true"/>
+<stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_STOP_AT_MAIN_SYMBOL" value="main"/>
+<booleanAttribute key="org.eclipse.cdt.launch.ENABLE_REGISTER_BOOKKEEPING" value="false"/>
+<booleanAttribute key="org.eclipse.cdt.launch.ENABLE_RESTORE_WATCHPOINTS" value="true"/>
+<booleanAttribute key="org.eclipse.cdt.launch.ENABLE_VARIABLE_BOOKKEEPING" value="false"/>
+<stringAttribute key="org.eclipse.cdt.launch.FORMAT" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?&gt;&lt;contentList&gt;&lt;content id=&quot;old_crc-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;crc_upper-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;flash_array-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;single_checksum-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;ret-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;ii-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;count-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;state--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;FrmStep--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;Timer_request_wait--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;new_crc--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;gSession--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[1]-ee_array-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;B2A_new_crc-main-(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[0]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[1]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[2]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[3]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[4]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[5]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[6]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[7]-Data-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[0]-Byte-Add-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[1]-Byte-Add-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[2]-Byte-Add-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[3]-Byte-Add-PS--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;FrmStep-Bits-BootConfigFlag--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;all-BootConfigFlag--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;lin_configured_NAD--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[0]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[1]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[2]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[3]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[4]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[5]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[6]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[7]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[8]-gSid--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;Count-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;CountTemp-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;CountProg-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;CheckSum-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;Status-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;NumBytes-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[0]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[1]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[2]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[3]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[4]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[5]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[6]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[7]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[8]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[9]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[10]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[11]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[12]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[13]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[14]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[15]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[16]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[17]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[18]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[19]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[20]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[21]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[22]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[23]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[24]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[25]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[26]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[27]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[28]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[29]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[30]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[31]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[32]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[33]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[34]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[35]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[36]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[37]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[38]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[39]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[40]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[41]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[42]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[43]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[44]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[45]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[46]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[47]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[48]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[49]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[50]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[51]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[52]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[53]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;content id=&quot;[54]-Data-ProgSRec--(format)&quot; val=&quot;4&quot;/&gt;&lt;/contentList&gt;"/>
+<stringAttribute key="org.eclipse.cdt.launch.GLOBAL_VARIABLES" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?&gt;&#13;&#10;&lt;globalVariableList/&gt;&#13;&#10;"/>
+<stringAttribute key="org.eclipse.cdt.launch.MEMORY_BLOCKS" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?&gt;&#13;&#10;&lt;memoryBlockExpressionList&gt;&#13;&#10;&lt;memoryBlockExpressionItem&gt;&#13;&#10;&lt;expression text=&quot;0x1001fc&quot;/&gt;&#13;&#10;&lt;/memoryBlockExpressionItem&gt;&#13;&#10;&lt;/memoryBlockExpressionList&gt;&#13;&#10;"/>
+<stringAttribute key="org.eclipse.cdt.launch.PROGRAM_NAME" value="FLASH/pwm_boot.elf"/>
+<stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="pwm_boot"/>
+<stringAttribute key="org.eclipse.cdt.launch.PROJECT_BUILD_CONFIG_ID_ATTR" value="com.freescale.s12z.toolchain.release.356591602"/>
+<listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+<listEntry value="/pwm_boot"/>
+</listAttribute>
+<listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+<listEntry value="4"/>
+</listAttribute>
+<stringAttribute key="process_factory_id" value="com.freescale.cdt.debug.cw.core.ProcessFactoryID"/>
+</launchConfiguration>
